@@ -26,4 +26,4 @@ Competitive long-distance triathlete competing at the **IRONMAN 70.3** and **Ful
 ---
 
 ### Contact
-* **LinkedIn:** [linkedin.com/in/s-christ](https://www.linkedin.com/in/s-christ/) *(remplacer par ton URL exacte)*
+* **LinkedIn:** [linkedin.com/in/s-christ](https://www.linkedin.com/in/s-christ/) 
